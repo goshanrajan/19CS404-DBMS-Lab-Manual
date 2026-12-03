@@ -38,15 +38,32 @@ HAVING condition;
 
 **Question 1**
 --
--- Paste Question 1 here
+-- What is the count of male and female patients?
 
-```sql
--- Paste your SQL code below for Question 1
-```
+Sample table: Patients Table
+<img width="1076" height="161" alt="image (3) sec" src="https://github.com/user-attachments/assets/5678a852-1fdc-4bd2-b922-905d1ad52881" />
+
+
+
+For example:
+
+Result
+Gender      TotalPatients
+----------  -------------
+Female      5
+Male        5
+
+
+
+
+<img width="1202" height="95" alt="Screenshot 2026-12-03 141737" src="https://github.com/user-attachments/assets/d017eff4-ccba-4da2-b22a-f2f426ed3a62" />
+
+
 
 **Output:**
 
-![Output1](output.png)
+<img width="1057" height="335" alt="Screenshot 2026-12-03 141815" src="https://github.com/user-attachments/assets/766629e2-f04d-4c4f-8b06-ac4b5e5755ca" />
+
 
 **Question 2**
 ---
