@@ -38,15 +38,50 @@ DROP VIEW view_name;
 
 **Question 1**
 --
--- Paste Question 1 here
+-- Write a SQL query to retrieve all columns from the CUSTOMERS table for customers whose Address as Delhi and age below 30
+
+Sample table: CUSTOMERS
+
+ID          NAME        AGE         ADDRESS     SALARY
+----------  ----------  ----------  ----------  ----------
+
+1          Ramesh     32              Ahmedabad     2000
+2          Khilan        25              Delhi                 1500
+3          Kaushik      23              Kota                  2000
+4          Chaitali       25             Mumbai            6500
+5          Hardik        27              Bhopal              8500
+6          Komal         22              Hyderabad       4500
+
+7           Muffy          24              Indore            10000
+
+ 
+ 
+
+For example:
+
+Result
+ID          NAME        AGE         ADDRESS     SALARY
+----------  ----------  ----------  ----------  ----------
+2           Khilan      25          Delhi       1500
+
 
 ```sql
--- Paste your SQL code below for Question 1
+1
+
+2
+
+4
+
+SELECT *
+FROM CUSTOMERS
+WHERE ADDRESS = 'Delhi' AND AGE < 30
+ORDER BY ID ASC;
 ```
 
 **Output:**
+<img width="1275" height="370" alt="image" src="https://github.com/user-attachments/assets/c7aab80a-2189-4acc-88de-e24b80c62fcc" />
 
-![Output1](output.png)
+
 
 **Question 2**
 ---
